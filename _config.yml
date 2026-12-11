@@ -1,0 +1,16 @@
+title: Markshift by Tweenfold
+description: Markdown for Confluence Cloud, and a one-click move off Render Markdown.
+author: Joel Cherian Kovoor
+email: hello@tweenfold.com
+theme: minima
+url: https://markshift.tweenfold.com
+baseurl: ""
+header_pages:
+  - docs/getting-started.md
+  - docs/converting.md
+  - docs/markdown.md
+  - docs/troubleshooting.md
+  - support.md
+  - security.md
+  - privacy.md
+  - terms.md
