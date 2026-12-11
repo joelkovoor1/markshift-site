@@ -41,6 +41,17 @@ The **Leave Markshift** tab works the same way. It replaces Markshift's own macr
 | Logging | Function logs contain fixed messages and error codes only. They hold no page content, titles, names or Markdown. |
 | Change management | Every release runs the unit test suite, `forge lint`, a full bundle build and a dependency audit before it is deployed. A known high or critical vulnerability blocks the release. |
 
+## Data residency
+
+Markshift stores data only in Atlassian services that follow your site's data residency location. If you pin Confluence to a location, or move it, Atlassian moves Markshift's data with it.
+
+| Data | In scope for data residency | Where it is stored |
+|---|---|---|
+| The Markdown in Markshift macros | Yes | In your Confluence pages, as part of their content |
+| The last conversion report: page IDs, titles, links and results | Yes | Forge hosted storage in your site |
+| Page content processed while a request runs | No | Not stored: it is only processed in memory. Atlassian may sometimes run a request outside your location |
+| Function logs | No | Atlassian's logging. They hold no page content, titles, names or Markdown |
+
 ## Vulnerability disclosure
 
 Email [hello@tweenfold.com](mailto:hello@tweenfold.com) with the details and steps to reproduce. We acknowledge reports within 2 business days and keep you updated until they are fixed. Please don't access data that isn't yours, and don't degrade service while testing. We won't take action against good-faith research that follows these rules. We also follow Atlassian's Marketplace security requirements.
